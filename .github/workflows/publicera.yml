@@ -9,6 +9,8 @@ name: Publicera
 on:
   push:
     branches: [main]
+    # Ändrade beskrivningar för utvecklingen publiceras inte (sparar GitHubs gratis minuter).
+    paths-ignore: [CLAUDE.md, README.md]
   workflow_dispatch:
 
 concurrency: publicera

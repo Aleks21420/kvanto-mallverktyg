@@ -39,3 +39,14 @@ Kvanto Transaktionsanalys.
   `node test/e2e/panel.cjs`.
 - Publicering: varje push till main publiceras på Cloudflare (.github/workflows/publicera.yml);
   adressen står i mallverktyg.json. Ikoner: `npm run ikoner`.
+
+# Publicering och kostnader (gäller alla Kvanto-repon)
+
+- Varje push till main publicerar och använder GitHubs gratis minuter (2 000 i månaden, delas
+  mellan repona; ungefär 1 minut per publicering). Samla därför ändringar: gör dem på grenen
+  `kommande` och pusha dit (det publiceras inte och sparas till nästa gång). Slå ihop till main
+  först när användaren ber om att publicera.
+- Ber användaren om en liten ändring och publicering: varna kort och föreslå att spara den till
+  nästa publicering. Publicera direkt bara om användaren ändå vill, eller om det är ett fel som stör
+  användarna. Säg alltid vilka sparade ändringar som väntar på grenen `kommande`.
+- Ändringar bara i CLAUDE.md eller README.md publiceras inte (paths-ignore i publicera.yml).
